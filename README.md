@@ -1,6 +1,6 @@
 # Load-test-on-D.C-Shunt-Generator
 ### Name: Naren SG
-### reg no: 212225240177
+### reg no: 212225080034
 Aim:
 ```
 To conduct load test on separately excited generators and to obtain the characteristics
